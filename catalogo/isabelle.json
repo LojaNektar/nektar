@@ -255,7 +255,7 @@
         "Perfume": "Body Splash Fakhar Gold - 300ml",
         "Venda": "R$ 109,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/c1ff6b688b495e6a7ecf155ee10c701b.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "Body Splash Fakhar Rose - 300ml",
@@ -369,7 +369,7 @@
         "Perfume": "Body Splash Maison Asrar Vanilla Voyage - 300ml",
         "Venda": "R$ 109,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/db871deba90659cf058bbed165bce4a3.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "Body Splash Marshmallow Blush - 300ml",
@@ -447,7 +447,7 @@
         "Perfume": "Body Splash Sabh al Ward Garden of Éden - 300ml",
         "Venda": "R$ 109,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/97ba506a67bb91edef6a730df21d0c39.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "Body Splash Sahah Shimmer - 300ml",
