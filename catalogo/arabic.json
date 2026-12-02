@@ -21,7 +21,7 @@
         "Perfume": "A024 - Arabic Royal Amber - 25ml",
         "Venda": "R$ 99,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/f1d85ee21b0b3f395c8d49d1a790cff8.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "A026 - Arabic Amber Rouge - 25ml",
@@ -159,7 +159,7 @@
         "Perfume": "Arabic Historic Doria - 25ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/b85baff6c76655c9b4d314ba2d38fe16.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "Arabic Khamrah - 25ml",

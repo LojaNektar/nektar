@@ -195,7 +195,7 @@
         "Perfume": "Body Splash Club de Nuit Overdose - 300ml",
         "Venda": "R$ 109,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/d1152a4a787e32ee3aa230ef48a400a7.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "Body Splash Club de Nuit Woman - 300ml",
@@ -255,13 +255,13 @@
         "Perfume": "Body Splash Fakhar Gold - 300ml",
         "Venda": "R$ 109,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/c1ff6b688b495e6a7ecf155ee10c701b.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "Body Splash Fakhar Rose - 300ml",
         "Venda": "R$ 109,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/01c374184ed1932a644eaca3b0062f79.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "Body Splash Fakhar Rose Shimmer - 300ml",
@@ -327,7 +327,7 @@
         "Perfume": "Body Splash Lá Vie Est Belle Shimmer - 300ml",
         "Venda": "R$ 109,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/52210d76cc1c21378daa453f78c92986.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "Body Splash Lattafa Fahad - 300ml",
@@ -423,7 +423,19 @@
         "Perfume": "Body Splash Sabah - 300ml",
         "Venda": "R$ 109,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/0e5b01145a7f28449617ac27a85514e6.webp",
-        "Ativo": false
+        "Ativo": true
+    },
+    {
+        "Perfume": "Body Splash Sabah al Ward Garden of Éden - 300ml",
+        "Venda": "R$ 109,90",
+        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/97ba506a67bb91edef6a730df21d0c39.webp",
+        "Ativo": true
+    },
+    {
+        "Perfume": "Body Splash Sabah Pearl - 300ml",
+        "Venda": "R$ 109,90",
+        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/fe10b67329c4929dcd0a8530014273e9.webp",
+        "Ativo": true
     },
     {
         "Perfume": "Body Splash Sabah Shimmer - 300ml",
@@ -531,7 +543,7 @@
         "Perfume": "Body Splash Yara Rosa - 300ml",
         "Venda": "R$ 109,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/d15e78b30a677deff5eba698e0aba94e.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "Body Splash Zaafaran Rafeef - 300ml",
@@ -621,7 +633,7 @@
         "Perfume": "Hidratante Angel - 200ml",
         "Venda": "R$ 99,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/f357053f7f6a71138aea5b6fa905f8d1.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "Hidratante Asad - 200ml",
@@ -801,7 +813,7 @@
         "Perfume": "Hidratante Yara Rosa - 200ml",
         "Venda": "R$ 119,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/cc6b03e9f84458a3d9d4bb86c6f5ed1a.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "Hidratante Yara Tous - 200ml",
@@ -1020,6 +1032,12 @@
         "Ativo": true
     },
     {
+        "Perfume": "Pasta Nayaat Nyra - 200gr",
+        "Venda": "R$ 159,90",
+        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/2e2268baed52145488d26835ed376cec.webp",
+        "Ativo": true
+    },
+    {
         "Perfume": "Pasta Queen Of Arábia - 200gr",
         "Venda": "R$ 159,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/b425e1034a648beb0bc8944764ee8ba5.webp",
@@ -1077,6 +1095,12 @@
         "Perfume": "Pasta The Kingdom - 200gr",
         "Venda": "R$ 159,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/08da4ab959d1474b792fc2dcbb7d94d1.webp",
+        "Ativo": true
+    },
+    {
+        "Perfume": "Pasta Vanilla Voyage - 200gr",
+        "Venda": "R$ 159,90",
+        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/a6773981248e3d3176ef1530e59399f2.webp",
         "Ativo": true
     },
     {
