@@ -213,7 +213,7 @@
         "Perfume": "Body Splash Dalal - 300ml",
         "Venda": "R$ 109,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/90812888cf6966768583181c9a773cb8.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "Body Splash Delilah - 300ml",
@@ -261,7 +261,7 @@
         "Perfume": "Body Splash Fakhar Rose - 300ml",
         "Venda": "R$ 109,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/01c374184ed1932a644eaca3b0062f79.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "Body Splash Fakhar Rose Shimmer - 300ml",
@@ -273,7 +273,7 @@
         "Perfume": "Body Splash Good Girl - 300ml",
         "Venda": "R$ 109,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/35ec4b66f1f1059b42de5f7ac22c2760.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "Body Splash Idole - 300ml",

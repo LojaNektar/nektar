@@ -591,7 +591,7 @@
         "Perfume": "177 - Chloé EDP - 25ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/56c64bdaa179fa4b1f33006469e4b9ea.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "178 - Pure Xs Paco Rabanne M 25ml",
@@ -651,7 +651,7 @@
         "Perfume": "194 - 212 VIP Sexy - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/26ea8985d2cd5d4e7ddf4357160a563c.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "194 - 212 VIP Sexy da Carolina Herrera - 25ml",
@@ -825,7 +825,7 @@
         "Perfume": "254 - Giorgio Armani Stronger With You - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/3580fc777001d548f1292443bb225b3f.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "256 - Lady Million Empire F 25ml",
@@ -999,7 +999,7 @@
         "Perfume": "323 -Jean Paul Le Male Elixir. - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/f7f0dedc4986c1296318eff5013b8013.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "324 - Jean Paul Gualtier La Belle F 25ml",
@@ -1365,7 +1365,7 @@
         "Perfume": "430 - Bvlgari Riva Solare - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/06c20cf4d8ac60a31f94378dc1a43c03.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "433 - YSL Myself M - 25ml",
@@ -1437,7 +1437,7 @@
         "Perfume": "446 - Scandall Intense da Jean Paul Gualtier- 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/b3111f31a4f990df5f44142917689ca6.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "447 - Louis Vuitton Imagination- 25ml",
