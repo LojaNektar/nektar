@@ -1,5 +1,47 @@
 [
     {
+        "Perfume": "007 - Body Splash Shimmer Dior J’adore - 250ml",
+        "Venda": "R$ 99,90",
+        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/d95afc35b4423a1a1876f1160004312d.webp",
+        "Ativo": true
+    },
+    {
+        "Perfume": "012 - Body Splash Shimmer Lá Vie Est Belle - 250ml",
+        "Venda": "R$ 99,90",
+        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/ae6dee6bf309d62f66df0d0ad4ad743d.webp",
+        "Ativo": true
+    },
+    {
+        "Perfume": "034 - Body Splash Shimmer 212 VIP Rose - 250ml",
+        "Venda": "R$ 99,90",
+        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/2d98b35bb6f1706685b61c7a36d57156.webp",
+        "Ativo": true
+    },
+    {
+        "Perfume": "126 - Body Splash Shimmer Good Girl - 250ml",
+        "Venda": "R$ 99,90",
+        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/5eae50a325e3d33265022e25db62bd76.webp",
+        "Ativo": true
+    },
+    {
+        "Perfume": "136 - Body Splash Shimmer Scandall - 250ml",
+        "Venda": "R$ 99,90",
+        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/16d34ed65c301479452489eea9a566ac.webp",
+        "Ativo": true
+    },
+    {
+        "Perfume": "303 - Body Splash Shimmer Devótion D&G - 250ml",
+        "Venda": "R$ 99,90",
+        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/09b24e40b2c5670d4b20715b56dea137.webp",
+        "Ativo": true
+    },
+    {
+        "Perfume": "445 - Body Splash Shimmer Prada Paradoxe- 250ml",
+        "Venda": "R$ 99,90",
+        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/afbf61b6f01f71dd55dd4ca50d10ef70.webp",
+        "Ativo": true
+    },
+    {
         "Perfume": "477 - Body Splash La Bomba- 250ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/d500981ca75d2195364a0e9e84a43126.webp",
@@ -16,6 +58,12 @@
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/7b3bf0126c7e15b71fb16717b4caee6f.webp",
         "Ativo": false
+    },
+    {
+        "Perfume": "565 - Body Splash Shimmer God Of Fire de Stéphane Humbert Lucas 777 - 250ml",
+        "Venda": "R$ 99,90",
+        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/08e390bb8f057b00919e1c317870ca8c.webp",
+        "Ativo": true
     },
     {
         "Perfume": "Body Splash Brand 007 - J’adore - 250ml",
