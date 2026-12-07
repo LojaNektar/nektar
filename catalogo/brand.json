@@ -333,7 +333,7 @@
         "Perfume": "091 - Calvin Klein Euphoria M 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/fbbb5375f032b86af01aeeabf8adf4ac.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "092 - YSL Moon París F 25ml",
@@ -679,6 +679,12 @@
     },
     {
         "Perfume": "205 - Jean Divine 25ml",
+        "Venda": "R$ 79,90",
+        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/69c76c36fc3eeea25a27fbafd2c32d84.webp",
+        "Ativo": false
+    },
+    {
+        "Perfume": "205 - Jean Paul Gualtier Divine - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/69c76c36fc3eeea25a27fbafd2c32d84.webp",
         "Ativo": true
@@ -1227,7 +1233,7 @@
         "Perfume": "380 - Baccarat Rouge Extrait - 25ml",
         "Venda": "R$ 99,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/996eb8fae49a62bc9031e584b71d5dfe.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "382 - Givenchy L’interdit F - 25ml",
