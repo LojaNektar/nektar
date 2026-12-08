@@ -159,7 +159,7 @@
         "Perfume": "034 - 212 VIP Rose Carolina Herrera F",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/d48a124f4be4c85329b7d77a9ea34ac5.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "039 - Chanel Chance F 25ml",
@@ -435,7 +435,7 @@
         "Perfume": "126- Good Girl Tradicional 25ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/8f5272e1983f59e5ce1e7927db2e0e63.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "128 - Tragedy of The Marquis M 25ml",
@@ -1137,7 +1137,7 @@
         "Perfume": "361 - Libre Intense - 25ml",
         "Venda": "R$ 99,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/80f54a8a750f582a5e42f6bdada130e5.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "365 - Fame Paco Rabanne F 25ml",
@@ -1449,7 +1449,7 @@
         "Perfume": "445 - Prada Paradoxe - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/497c14f231daa892a4fad6fb030669e8.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "446 - Scandall Intense da Jean Paul Gualtier- 25ml",
