@@ -433,9 +433,9 @@
     },
     {
         "Perfume": "126- Good Girl Tradicional 25ml",
-        "Venda": "R$ 89,90",
-        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/8f5272e1983f59e5ce1e7927db2e0e63.webp",
-        "Ativo": false
+        "Venda": "R$ 109,90",
+        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/c13d20c3445b8e0bdc9a24bcf3c59164.webp",
+        "Ativo": true
     },
     {
         "Perfume": "128 - Tragedy of The Marquis M 25ml",
@@ -513,7 +513,7 @@
         "Perfume": "154 - 212 VIP Black da Carolina Herrera - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/aca6f9af85039f69ff1dee30a0533f3a.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "155 - Acqua Di Gio de Giorgio Armani M 25ml",
@@ -663,7 +663,7 @@
         "Perfume": "194 - 212 VIP Sexy da Carolina Herrera - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/6f01425491ab6f748950acd6ea98abe3.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "202 - Black XS M - 25ml",
@@ -711,7 +711,7 @@
         "Perfume": "216 - Kenzo Flower F 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/a400fc986fc108fe22b4fa18e6c0f30c.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "220 - Giorgio Armani Acqua di Giò Profumo - 25ml",
@@ -723,7 +723,7 @@
         "Perfume": "221 - Marc Jacobs Decadense (Bolsinha) - 25ml",
         "Venda": "R$ 99,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/b37a182f3591726324c38d99eab67376.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "224 - Dolce & Gabbana K Men - 25ml",
@@ -981,7 +981,7 @@
         "Perfume": "315 - Sauvage Elixir M - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/4cb745b2f33a2fbe5837cde80ae606bf.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "316 - Scandal Gold - 25ml",
@@ -1191,7 +1191,7 @@
         "Perfume": "373 - Dolce & Gabbana Queen - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/6e78a57336cb625b39b7aa603aa3241c.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "374 - Black Opium Le Parfum - 25ml",
@@ -1449,7 +1449,7 @@
         "Perfume": "445 - Prada Paradoxe - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/497c14f231daa892a4fad6fb030669e8.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "446 - Scandall Intense da Jean Paul Gualtier- 25ml",
