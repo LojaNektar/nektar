@@ -663,7 +663,7 @@
         "Perfume": "194 - 212 VIP Sexy da Carolina Herrera - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/6f01425491ab6f748950acd6ea98abe3.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "202 - Black XS M - 25ml",
@@ -723,7 +723,7 @@
         "Perfume": "221 - Marc Jacobs Decadense (Bolsinha) - 25ml",
         "Venda": "R$ 99,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/b37a182f3591726324c38d99eab67376.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "224 - Dolce & Gabbana K Men - 25ml",
@@ -981,7 +981,7 @@
         "Perfume": "315 - Sauvage Elixir M - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/4cb745b2f33a2fbe5837cde80ae606bf.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "316 - Scandal Gold - 25ml",
@@ -1161,7 +1161,7 @@
         "Perfume": "368 - Tom Ford Cherry Smoke - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/b2196ff3c73c222f65f5a57ec992f39d.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "369 - Tom Ford Eletric Cherry - 25ml",
