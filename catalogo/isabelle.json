@@ -87,7 +87,7 @@
         "Perfume": "Body Splash Angel - 300ml",
         "Venda": "R$ 109,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/a26e110315844d79b209d894a86d7f8a.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "Body Splash Armaf Club de Nuit Fuego - 300ml",
@@ -99,7 +99,7 @@
         "Perfume": "Body Splash Asad Bourbon - 300ml",
         "Venda": "R$ 109,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/7467fe413dd1875479db6a0d42fc7975.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "Body Splash Asad Elixir - 300ml",
@@ -183,7 +183,7 @@
         "Perfume": "Body Splash Club de Nuit Intense - 300ml",
         "Venda": "R$ 109,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/7a44eb41e9892ec22ba6520e25c030a1.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "Body Splash Club de Nuit Maleka - 300ml",
@@ -411,7 +411,7 @@
         "Perfume": "Body Splash Queen Of Arábia - 300ml",
         "Venda": "R$ 109,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/dd23472240f4f75c54828fff68eaf85f.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "Body Splash Royal Amber - 300ml",

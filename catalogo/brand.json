@@ -108,6 +108,12 @@
         "Ativo": true
     },
     {
+        "Perfume": "023 - Versace Cristal Noir F 25ml",
+        "Venda": "R$ 79,90",
+        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/ad899e0b87c7a3624b6d3fca593301a2.webp",
+        "Ativo": true
+    },
+    {
         "Perfume": "024 - Versace Bright Crystal - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/bda071b9d8704c1c9a9b57eef08b4405.webp",
@@ -513,7 +519,7 @@
         "Perfume": "154 - 212 VIP Black da Carolina Herrera - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/aca6f9af85039f69ff1dee30a0533f3a.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "155 - Acqua Di Gio de Giorgio Armani M 25ml",
@@ -882,6 +888,12 @@
         "Ativo": true
     },
     {
+        "Perfume": "278 - Jo Malone Wild Bluebell - 25ml",
+        "Venda": "R$ 79,90",
+        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/b0a27d643d5945ce253f973a3abc2b0e.webp",
+        "Ativo": true
+    },
+    {
         "Perfume": "283 - Angel Nova Fem - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/b96d5aee463dc61e218edb1ba083df3d.webp",
@@ -1137,7 +1149,7 @@
         "Perfume": "361 - Libre Intense - 25ml",
         "Venda": "R$ 99,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/80f54a8a750f582a5e42f6bdada130e5.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "365 - Fame Paco Rabanne F 25ml",
@@ -1191,7 +1203,7 @@
         "Perfume": "373 - Dolce & Gabbana Queen - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/6e78a57336cb625b39b7aa603aa3241c.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "374 - Black Opium Le Parfum - 25ml",
@@ -1233,7 +1245,7 @@
         "Perfume": "380 - Baccarat Rouge Extrait - 25ml",
         "Venda": "R$ 99,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/996eb8fae49a62bc9031e584b71d5dfe.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "382 - Givenchy L’interdit F - 25ml",
@@ -1293,6 +1305,12 @@
         "Perfume": "396 - Moschino Toy Boy 2 Branco F 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/513f1dd7edef17a4dc1cb64b21e45a88.webp",
+        "Ativo": true
+    },
+    {
+        "Perfume": "401 - Armani Pivoine Suzhou - 25ml",
+        "Venda": "R$ 79,90",
+        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/75cf3bd3ab3be256d2abeb6767ef4c4c.webp",
         "Ativo": true
     },
     {

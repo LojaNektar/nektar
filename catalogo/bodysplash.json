@@ -69,7 +69,7 @@
         "Perfume": "Body Splash Brand 007 - J’adore - 250ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/0673d1540a88ee59f43745fd975b19a4.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "Body Splash Brand 012 - La Vie Est Belle - 250ml",
@@ -82,6 +82,12 @@
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/a1066556df1a9a169220226eb7f8d856.webp",
         "Ativo": false
+    },
+    {
+        "Perfume": "Body Splash Brand 034 - 212 VIP Rose - 250ml",
+        "Venda": "R$ 89,90",
+        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/a7739a9f917f4c2498856aa52a1c824a.webp",
+        "Ativo": true
     },
     {
         "Perfume": "Body Splash Brand 087 - Olympea - 250ml",
@@ -105,6 +111,12 @@
         "Perfume": "Body Splash Brand 126 - Good Girl Tradicional - 250ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/879681dbee46c0e8e004eaeb6df54cdb.webp",
+        "Ativo": true
+    },
+    {
+        "Perfume": "Body Splash Brand 136 - Scandal - 250ml",
+        "Venda": "R$ 89,90",
+        "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/1c4603bc99a2376d068bcbd6a13ad090.webp",
         "Ativo": true
     },
     {
