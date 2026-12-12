@@ -321,7 +321,7 @@
         "Perfume": "Body Splash Lá Vie Est Belle - 300ml",
         "Venda": "R$ 109,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/5e99ff16043a5e66248ca062e623c4e2.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "Body Splash Lá Vie Est Belle Shimmer - 300ml",
@@ -411,7 +411,7 @@
         "Perfume": "Body Splash Queen Of Arábia - 300ml",
         "Venda": "R$ 109,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/dd23472240f4f75c54828fff68eaf85f.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "Body Splash Royal Amber - 300ml",
@@ -471,7 +471,7 @@
         "Perfume": "Body Splash Salvo - 300ml",
         "Venda": "R$ 109,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/2c9bcea8d0ad2dfc600d93f24ecd0ee4.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "Body Splash Sarah (Lattafa Nebras) - 300ml",
@@ -891,7 +891,7 @@
         "Perfume": "Pasta Angel - 200gr",
         "Venda": "R$ 169,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/1286b094b7b78ab785aa7801210a3dc6.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "Pasta Armaf Club de Nuit Elite - 200gr",
@@ -975,7 +975,7 @@
         "Perfume": "Pasta Fakhar Gold - 200ml",
         "Venda": "R$ 159,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/45127a9de1d5211e786f412dd6a73a23.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "Pasta Fakhar Rose - 200gr",
