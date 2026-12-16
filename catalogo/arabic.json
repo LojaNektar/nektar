@@ -39,7 +39,7 @@
         "Perfume": "A028 - Arabic Club de Nuit Intense - 25ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/3195dfa35614c92e19bdad1d7fcdbf6c.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "A037 - Arabic Sakeena - 25ml",
@@ -201,7 +201,7 @@
         "Perfume": "Arabic Spectre Ghost - 25ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/c53e8c3b8c9b42f2cd249feb1eab5a65.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "Arabic Tharwah Gold -25 ml",

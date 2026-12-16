@@ -165,7 +165,7 @@
         "Perfume": "034 - 212 VIP Rose Carolina Herrera F",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/d48a124f4be4c85329b7d77a9ea34ac5.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "039 - Chanel Chance F 25ml",
@@ -1215,7 +1215,7 @@
         "Perfume": "375 - Jean Paul Lá Belle Parfum - 25ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/7c8cb9def6e0cf8112574033070f9953.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "376 - Jean Paul Gualtier Le Beau - 25ml",
@@ -1341,7 +1341,7 @@
         "Perfume": "410 - Dolce & Gabanna Red F 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/28342079b749b220cfb75fb5f8d60f55.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "415 - Fame Parfum F 25ml",
@@ -1359,7 +1359,7 @@
         "Perfume": "423 - Invictus Victory Extrait - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/630c9fd6574987fa8217486950cd57df.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "424 - Olympea Extrait Parfum - 25ml",
@@ -1407,7 +1407,7 @@
         "Perfume": "433 - YSL Myself M - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/73bb2eeffa351fcb97c386ecbcbbced8.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "434 - Kilian Angel’s Share F - 25ml",
