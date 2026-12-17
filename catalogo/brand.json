@@ -81,7 +81,7 @@
         "Perfume": "018 - Hugo Boss Just Different M - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/27800383622c73af5dcb926b04b1d629.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "019 - Paco Rabanne Black XS For Her F - 25ml",
@@ -105,7 +105,7 @@
         "Perfume": "022 - Marc Jacob’s Decadense - 25ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/60a9943695314db9dcd93869edd18a38.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "023 - Versace Cristal Noir F 25ml",
@@ -1017,7 +1017,7 @@
         "Perfume": "322 - Very Good Lady Elixir - 25ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/1e230ea6b090d0a0193ba71fe08df469.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "323 -Jean Paul Le Male Elixir. - 25ml",
@@ -1557,7 +1557,7 @@
         "Perfume": "510 - Cherry Bubbles - 25ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/b9de796c83f859c663e494180649f223.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "530 - Jean Paul Gualtier Divine Elixir - 25ml",
