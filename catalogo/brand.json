@@ -81,7 +81,7 @@
         "Perfume": "018 - Hugo Boss Just Different M - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/27800383622c73af5dcb926b04b1d629.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "019 - Paco Rabanne Black XS For Her F - 25ml",
@@ -105,7 +105,7 @@
         "Perfume": "022 - Marc Jacob’s Decadense - 25ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/60a9943695314db9dcd93869edd18a38.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "023 - Versace Cristal Noir F 25ml",
@@ -207,7 +207,7 @@
         "Perfume": "054 - Creed Aventus - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/bc2e4e3ac8b67640aa2becffdd4b253e.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "055 - YSL Black Opium F 25ml",
@@ -345,7 +345,7 @@
         "Perfume": "092 - YSL Moon París F 25ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/68606b77a97c6e415511a55420b22d2c.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "093 - Dolce & Gabanna Light Blue F 25 ml",
@@ -729,7 +729,7 @@
         "Perfume": "221 - Marc Jacobs Decadense (Bolsinha) - 25ml",
         "Venda": "R$ 99,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/b37a182f3591726324c38d99eab67376.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "224 - Dolce & Gabbana K Men - 25ml",
@@ -1017,7 +1017,7 @@
         "Perfume": "322 - Very Good Lady Elixir - 25ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/1e230ea6b090d0a0193ba71fe08df469.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "323 -Jean Paul Le Male Elixir. - 25ml",
@@ -1071,7 +1071,7 @@
         "Perfume": "335 - My Way Floral F - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/921bd1d8b712bb2a33b5c714448c1cdc.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "336 - My Way Intense F 25ml",
@@ -1215,7 +1215,7 @@
         "Perfume": "375 - Jean Paul Lá Belle Parfum - 25ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/7c8cb9def6e0cf8112574033070f9953.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "376 - Jean Paul Gualtier Le Beau - 25ml",
@@ -1359,7 +1359,7 @@
         "Perfume": "423 - Invictus Victory Extrait - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/630c9fd6574987fa8217486950cd57df.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "424 - Olympea Extrait Parfum - 25ml",
