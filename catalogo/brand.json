@@ -627,7 +627,7 @@
         "Perfume": "181 - Bad Boy 25ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/ad55a6fe8ed936cb489f15f6c805d90e.webp",
-        "Ativo": false
+        "Ativo": true
     },
     {
         "Perfume": "188 - My Way F - 25ml",
@@ -1587,7 +1587,7 @@
         "Perfume": "555 - Valentino Donna Born in Roma Extradose - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/42ad33af372d438843e9302be8e14153.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "556 - Fame in Love Paco Rabanne - 25ml",
