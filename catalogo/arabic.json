@@ -81,7 +81,7 @@
         "Perfume": "Arabic Asad - 25ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/826dc74f0d81342879a2c631fb78f809.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "Arabic Asad Bourbon - 25ml",
@@ -123,7 +123,7 @@
         "Perfume": "Arabic Club de Nuit Iconic - 25ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/3d7dc550241a73b744618539588422b3.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "Arabic Club de nuit Precieux -25ml",
