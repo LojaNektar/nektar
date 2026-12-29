@@ -795,7 +795,7 @@
         "Perfume": "239 - Dior Joy - 25ml",
         "Venda": "R$ 99,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/ca0ff04d9ef18c1a9c71ac09b2e813ec.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "240 - Ex Nihilo Fleur Narcotique - 25ml",
@@ -1479,7 +1479,7 @@
         "Perfume": "447 - Louis Vuitton Imagination- 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/15b09025c52ef7025a334606e08bd438.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "455 - Narciso Rodriguez Poudree - 25ml",
@@ -1587,7 +1587,7 @@
         "Perfume": "555 - Valentino Donna Born in Roma Extradose - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/42ad33af372d438843e9302be8e14153.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "556 - Fame in Love Paco Rabanne - 25ml",
