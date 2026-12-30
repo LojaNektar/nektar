@@ -255,7 +255,7 @@
         "Perfume": "065 - Angel or Demon Lê Secret - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/e1347aeb930ab8a2d7cb840890a30a42.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "066 - Silver Scent Intense M 25ml",
@@ -1125,7 +1125,7 @@
         "Perfume": "350 - Invictus Platinum - 25ml",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/5d317f0038004cfe75cbb766c1f13faa.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "351 - Versace Dylan Turquoise F 25ml",
@@ -1353,7 +1353,7 @@
         "Perfume": "420 - Dior Etoile Bonne - 25ml (Infantil)",
         "Venda": "R$ 79,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/819b112bf03ec5783c10c1eb96d1e0a0.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "423 - Invictus Victory Extrait - 25ml",
@@ -1539,7 +1539,7 @@
         "Perfume": "505 - Moschino Vanilla Island - 25ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/68c6d558b54ef74f7b41db50d125d1b8.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "508 - Fruity Fizz - 25ml",

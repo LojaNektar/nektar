@@ -39,13 +39,13 @@
         "Perfume": "445 - Body Splash Shimmer Prada Paradoxe- 250ml",
         "Venda": "R$ 99,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/afbf61b6f01f71dd55dd4ca50d10ef70.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "477 - Body Splash La Bomba- 250ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/d500981ca75d2195364a0e9e84a43126.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "483 - Body Splash Chance Splend - 250ml",
@@ -219,7 +219,7 @@
         "Perfume": "Body Splash Shimmer Dream Brand Pure Seduction - 250ml",
         "Venda": "R$ 89,90",
         "Imagem": "https://cdn.vendizap.com/vendizap-produtos-thumbs/92a43af79d91a4b0f46fc646d3ecb161.webp",
-        "Ativo": true
+        "Ativo": false
     },
     {
         "Perfume": "Body Splash Shimmer Dream Brand Velvet Petals - 250ml",
